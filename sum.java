@@ -5,3 +5,4 @@ public class sum {
         System.out.println("sum is" + 2 + 4);
     }
 }
+
